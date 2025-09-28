@@ -1,0 +1,97 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Thực Đơn Ăn Uống</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+    }
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+    .card p {
+      color: #555;
+      font-size: 15px;
+      padding: 0 10px 15px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🌿 Thực Đơn Ăn Uống Ngon Mỗi Ngày 🌿
+  </header>
+
+  <div class="menu-container">
+    <div class="card">
+      <img src="phobo1.jpg" alt="Phở bò">
+      <h3>Phở Bò</h3>
+      <p>Nước dùng ngọt thanh, bánh phở mềm, thịt bò tươi ngon.</p>
+    </div>
+
+    <div class="card">
+      <img src="comga.jpg" alt="Cơm gà">
+      <h3>Cơm Gà</h3>
+      <p>Cơm vàng óng, gà luộc mềm dai, ăn kèm nước mắm chua ngọt.</p>
+    </div>
+
+    <div class="card">
+      <img src="bunchahn.jpg" alt="Bún chả">
+      <h3>Bún Chả Hà Nội</h3>
+      <p>Bún tươi, chả nướng thơm lừng, nước mắm pha chuẩn vị.</p>
+    </div>
+
+    <div class="card">
+      <img src="goicuon.jpg" alt="Gỏi cuốn">
+      <h3>Gỏi Cuốn</h3>
+      <p>Bánh tráng cuốn tôm thịt, rau sống, chấm mắm nêm ngon miệng.</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Thực đơn Việt | Thiết kế bởi sinh viên LT17TT   ( sđt:0787491281)
+  </footer>
+</body>
+</html>
